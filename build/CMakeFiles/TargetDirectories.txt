@@ -1,0 +1,4 @@
+/home/juanpni/garfieldpp/sims/Electroluminescence/build/CMakeFiles/Electroluminescence_example.dir
+/home/juanpni/garfieldpp/sims/Electroluminescence/build/CMakeFiles/userHandle.dir
+/home/juanpni/garfieldpp/sims/Electroluminescence/build/CMakeFiles/edit_cache.dir
+/home/juanpni/garfieldpp/sims/Electroluminescence/build/CMakeFiles/rebuild_cache.dir
